@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Tools Directory</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🤖 AI Tools Directory</h1>
+    <p>Discover and filter the best AI tools for your workflow</p>
+    
+    <div class="search-container">
+      <input type="text" id="searchInput" placeholder="Search AI tools...">
+    </div>
+
+    <div class="categories" id="categoryButtons">
+      <button class="cat-btn active" onclick="filterCategory('All')">All</button>
+      <button class="cat-btn" onclick="filterCategory('Coding')">Coding</button>
+      <button class="cat-btn" onclick="filterCategory('Writing')">Writing</button>
+      <button class="cat-btn" onclick="filterCategory('Image')">Image</button>
+      <button class="cat-btn" onclick="filterCategory('Productivity')">Productivity</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="tools-grid" id="toolsGrid">
+      <!-- Tools will be rendered here dynamically -->
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
