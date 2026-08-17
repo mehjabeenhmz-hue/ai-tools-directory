@@ -1,6 +1,7 @@
 const tools = [
   { name: "ChatGPT", category: "Writing", desc: "Advanced AI chatbot for writing, ideation, and reasoning.", url: "https://chatgpt.com" },
   { name: "GitHub Copilot", category: "Coding", desc: "AI pair programmer that auto-completes code in editor.", url: "https://github.com/features/copilot" },
+  { name: "Agent QA", category: "Coding", desc: "Source-available CLI and MCP server for testing AI agents across browser and mobile workflows.", url: "https://github.com/vostride/agent-qa" },
   { name: "Midjourney", category: "Image", desc: "Generates high-quality images from text descriptions.", url: "https://midjourney.com" },
   { name: "Claude AI", category: "Writing", desc: "Powerful AI assistant for coding, writing, and analysis.", url: "https://claude.ai" },
   { name: "Notion AI", category: "Productivity", desc: "Notes and workspace assistant powered by AI.", url: "https://notion.so" },
